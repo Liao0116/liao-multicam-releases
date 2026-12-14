@@ -2,5 +2,14 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>LIAO 多機位</title>
+    <item>
+      <title>0.1 (2)</title>
+      <pubDate>Mon, 14 Dec 2026 13:52:25 +0700</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[第一版]]></description>
+      <enclosure url="https://github.com/Liao0116/liao-multicam-releases/releases/download/v0.1-2/LIAO-MultiCam-0.1-2.zip" type="application/octet-stream" sparkle:edSignature="f30jkBIWbuJqbCG3VUr0o9zdU30xGotjCkhGwu5YStGuzPzei0HEBfUrpCQfz/l+hu+p7b4d1faOFfpOSbZoCg==" length="9274016" />
+    </item>
   </channel>
 </rss>
